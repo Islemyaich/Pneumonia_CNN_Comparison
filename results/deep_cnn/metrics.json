@@ -1,0 +1,18 @@
+{
+    "accuracy": 0.6426282051282052,
+    "precision": 0.636215334420881,
+    "recall": 1.0,
+    "specificity": 0.04700854700854701,
+    "f1_score": 0.7776669990029911,
+    "auc": 0.898531667762437,
+    "true_negative": 11,
+    "false_positive": 223,
+    "false_negative": 0,
+    "true_positive": 390,
+    "threshold": 0.5,
+    "model": "Deep CNN",
+    "training_time_seconds": 2583.4845556000073,
+    "total_parameters": 13236929,
+    "trainable_parameters": 13235457,
+    "test_images": 624
+}

@@ -5,5 +5,4 @@ __pycache__/
 .vscode/
 data/
 models/*.keras
-results/
 .DS_Store

@@ -1,0 +1,18 @@
+{
+    "accuracy": 0.8782051282051282,
+    "precision": 0.8458149779735683,
+    "recall": 0.9846153846153847,
+    "specificity": 0.7008547008547008,
+    "f1_score": 0.909952606635071,
+    "auc": 0.9672145518299365,
+    "true_negative": 164,
+    "false_positive": 70,
+    "false_negative": 6,
+    "true_positive": 384,
+    "threshold": 0.5,
+    "model": "EfficientNetB0 Feature Extraction",
+    "training_time_seconds": 1344.3316207000025,
+    "total_parameters": 4213668,
+    "trainable_parameters": 164097,
+    "test_images": 624
+}

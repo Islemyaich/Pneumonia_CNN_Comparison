@@ -1,0 +1,18 @@
+{
+    "accuracy": 0.907051282051282,
+    "precision": 0.8990384615384616,
+    "recall": 0.958974358974359,
+    "specificity": 0.8205128205128205,
+    "f1_score": 0.9280397022332506,
+    "auc": 0.964069690992768,
+    "true_negative": 192,
+    "false_positive": 42,
+    "false_negative": 16,
+    "true_positive": 374,
+    "threshold": 0.5,
+    "model": "EfficientNetB0 Fine-Tuning",
+    "training_time_seconds": 4910.164379900001,
+    "total_parameters": 4213668,
+    "trainable_parameters": 4171645,
+    "test_images": 624
+}
