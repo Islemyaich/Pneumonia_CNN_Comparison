@@ -1,0 +1,5 @@
+model,training_time_seconds,total_parameters,trainable_parameters,test_images
+Simple CNN,1703.4744822999928,11169089,11169089,624
+Deep CNN,2583.4845556000073,13236929,13235457,624
+EfficientNetB0 Feature Extraction,1344.3316207000025,4213668,164097,624
+EfficientNetB0 Fine-Tuning,4910.164379900001,4213668,4171645,624
