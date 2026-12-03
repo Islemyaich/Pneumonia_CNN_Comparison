@@ -90,18 +90,17 @@ First make sure the dataset exists:
 python prepare_data.py
 ```
 
-Train all four models sequentially:
+Each model has its own training script. Run only the model you want:
 ```bash
-python train_all.py
+python train_simple_cnn.py
+python train_deep_cnn.py
+python train_efficientnet_fe.py
+python train_efficientnet_ft.py
 ```
 
-Train only one model:
-```bash
-python train_model.py --model simple_cnn
-python train_model.py --model deep_cnn
-python train_model.py --model efficientnet_fe
-python train_model.py --model efficientnet_ft
-```
+Each command trains only its corresponding model. Alternatively, `train_model.py
+--model <model_key>` lets you select one model from the command line. `train_all.py`
+is available only if you explicitly want to run all four experiments sequentially.
 
 Default experiment settings are in `config.py`:
 - Image size: 224 × 224
